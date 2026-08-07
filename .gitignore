@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+output/playwright/*
+!output/playwright/.gitkeep
+*.log
+public/fonts/*.ttf
+*.tsbuildinfo
+/vite.config.js
+/vite.config.d.ts
+/vitest.config.js
+/vitest.config.d.ts
